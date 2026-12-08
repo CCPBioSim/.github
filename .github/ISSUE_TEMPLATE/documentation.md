@@ -1,6 +1,7 @@
 ---
 name: Documentation
 about: Suggest updates or additions to documentation
+title: "[Docs]: "
 labels: documentation
 assignees: ''
 ---
