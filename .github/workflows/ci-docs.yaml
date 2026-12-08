@@ -6,7 +6,7 @@ on:
       python-versions:
         description: JSON array of Python versions to build the docs with.
         type: string
-        default: '["3.14"]'
+        default: '["3.15"]'
       os:
         description: JSON array of runner labels to build the docs on.
         type: string

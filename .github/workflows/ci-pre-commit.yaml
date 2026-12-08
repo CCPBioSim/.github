@@ -6,7 +6,7 @@ on:
       python-version:
         description: Python version used to run pre-commit.
         type: string
-        default: "3.14"
+        default: "3.15"
       extras:
         description: Optional-dependency group that installs pre-commit and the hook requirements. Leave empty to install pre-commit alone.
         type: string

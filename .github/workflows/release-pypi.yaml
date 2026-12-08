@@ -10,7 +10,7 @@ on:
       python-version:
         description: Python version used to build the distributions.
         type: string
-        default: "3.14"
+        default: "3.15"
       repository-url:
         description: Package index upload URL. Leave empty to publish to PyPI, or set it to test against TestPyPI.
         type: string
