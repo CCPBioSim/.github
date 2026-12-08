@@ -1,6 +1,7 @@
 ---
 name: General report
 about: Provide general feedback or inquiries
+title: "[General]: "
 labels: general
 assignees: ''
 ---
