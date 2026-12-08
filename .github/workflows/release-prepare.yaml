@@ -40,7 +40,7 @@ on:
       python-version:
         description: Python version set up for version-command and release-assets-command.
         type: string
-        default: "3.14"
+        default: "3.15"
       dry-run:
         description: Run the version check and show the version file changes, then stop before opening a pull request, tagging or releasing.
         type: boolean

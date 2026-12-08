@@ -10,7 +10,7 @@ on:
       python-versions:
         description: JSON array of Python versions to test.
         type: string
-        default: '["3.12", "3.13", "3.14"]'
+        default: '["3.13", "3.14", "3.15"]'
       os:
         description: JSON array of runner labels to test on.
         type: string
@@ -47,7 +47,7 @@ on:
           Python version whose leg measures coverage. When it is not one of
           python-versions, the first entry of python-versions is used instead.
         type: string
-        default: "3.14"
+        default: "3.15"
       coverage-flag:
         description: >-
           Name for this coverage report. When set, it is uploaded as a named

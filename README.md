@@ -164,7 +164,7 @@ Every package repository uses the same set of caller workflows. Start from [Pyth
 
 Python versions come from the shared defaults, so the files list none unless `requires-python` is narrower. A conda-based package adds `conda-packages` for the programs pip cannot install, and a package that needs an extra matrix axis puts a normal `strategy.matrix` on the calling job. Workflows that only one package needs, such as regression tests or a Docker image build, stay in that repository next to these files.
 
-Branch protection requires the checks from `pr.yaml`. Their names come from the job and workflow names, for example `Unit / Test (ubuntu-26.04, py3.14)`, so update the required checks when a matrix or job name changes.
+Branch protection requires the checks from `pr.yaml`. Their names come from the job and workflow names, for example `Unit / Test (ubuntu-26.04, py3.15)`, so update the required checks when a matrix or job name changes.
 
 **Dependency floors.** Set `lowest-dependencies-check: true` on the test job. After the normal tests, each leg reinstalls the lowest versions `pyproject.toml` allows for its direct dependencies and runs the tests again, so the floors are checked on every OS and Python version without extra jobs. Coverage is measured only in the normal run. `weekly-tests.yaml` runs it too, so no separate floors workflow is needed.
 
