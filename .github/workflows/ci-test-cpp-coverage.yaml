@@ -141,7 +141,7 @@ jobs:
           python -m pytest "${extra_args[@]}" "${TEST_PATH}"
 
       - name: Upload coverage to Coveralls
-        uses: CCPBioSim/.github/actions/cpp-coverage-upload@f72e64d2dc791ad5ceda145777a3922895d92a5d # 0.17.0
+        uses: CCPBioSim/.github/actions/cpp-coverage-upload@aedbda32d2191ae1a27ce010dc2901a0dac8407f # 0.18.0
         with:
           filters: ${{ inputs.filters }}
           flag-name: ${{ inputs.flag-name }}
